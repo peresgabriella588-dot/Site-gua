@@ -1,0 +1,49 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ÁGUA. — Uma experiência interativa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="app">
+<header class="nav"><a class="logo" href="#home">💧 ÁGUA<span>.</span></a><div class="navlinks"><a href="#home">Início</a><button data-screen="planet">Planeta</button><button data-screen="cycle">Ciclo</button><button data-screen="lab">Laboratório</button><button data-screen="games">Desafios</button></div><button id="sound" class="pill">🔊 Sons</button></header>
+
+<section id="home" class="screen home active">
+<div class="homegrid"><div><small class="eyebrow">PROJETO INTERATIVO • 2026</small><h1>Água.<br><em>Mais do que você vê.</em></h1>
+<p>Explore o planeta, descubra como a água se movimenta, investigue a molécula H₂O, calcule seu consumo e teste seus conhecimentos.</p>
+<div class="homeactions"><button class="bigbtn" data-screen="explore">🚀 Começar a explorar</button><a class="ghost" href="#about">Por que a água importa? ↓</a></div>
+<div class="ministats"><span><b>97,5%</b>água salgada</span><span><b>2,5%</b>água doce</span><span><b>H₂O</b>fórmula da água</span></div></div>
+<div class="heroorb"><div class="orb">H₂O<div class="orbshine"></div></div><i>🌿</i><b class="tag t1">VIDA<br><small>começa com água</small></b><b class="tag t2">CONSUMO<br><small>vai além da torneira</small></b></div></div>
+<div class="about" id="about"><small class="eyebrow">A ÁGUA ESTÁ EM TODO LUGAR</small><h2>Ela sustenta <em>a vida.</em></h2><div class="aboutcards"><article>🧬<b>Seres vivos</b><p>Participa do funcionamento das células e do transporte de substâncias.</p></article><article>🌳<b>Natureza</b><p>Circula entre atmosfera, solo, rios, plantas, mares e seres vivos.</p></article><article>🏠<b>Dia a dia</b><p>Está presente no que bebemos, usamos e até no que consumimos.</p></article></div></div>
+</section>
+
+<section id="explore" class="screen inner"><div class="screenhead"><button class="backhome">← Início</button><small class="eyebrow">CENTRAL DE EXPLORAÇÃO</small><h2>Escolha seu <em>caminho.</em></h2><p>Aqui você não precisa só rolar: cada módulo abre uma experiência diferente.</p></div>
+<div class="modules">
+<button data-screen="planet"><strong>🌎</strong><span>PLANETA</span><small>Água doce × salgada</small></button>
+<button data-screen="cycle"><strong>🌧️</strong><span>CICLO DA ÁGUA</span><small>Veja cada etapa acontecer</small></button>
+<button data-screen="consume"><strong>💧</strong><span>MEU CONSUMO</span><small>Calcule sua pegada</small></button>
+<button data-screen="lab"><strong>🔬</strong><span>LABORATÓRIO H₂O</span><small>Investigue a molécula</small></button>
+<button data-screen="games"><strong>🧠</strong><span>DESAFIOS</span><small>Quiz + jogo de decisões</small></button>
+<button data-screen="facts"><strong>💡</strong><span>VOCÊ SABIA?</span><small>Abra as gotinhas</small></button>
+<button data-screen="mission"><strong>🌱</strong><span>MISSÃO</span><small>Ganhe sua conquista</small></button>
+</div></section>
+
+<section id="planet" class="screen inner dark"><div class="screenhead"><button class="backhome">← Explorar</button><small class="eyebrow">01 • PLANETA</small><h2>Um planeta azul com <em>pouca água doce.</em></h2></div>
+<div class="planetbox"><div class="world">🌍<span class="pin">💧</span><span class="pin p2">💧</span><span class="pin p3">💧</span></div><div class="waterchoice"><button class="wtab active" data-water="salt">🌊 <b>97,5%</b><small>Água salgada</small></button><button class="wtab" data-water="fresh">💧 <b>2,5%</b><small>Água doce</small></button><div id="watercopy"><h3>Água salgada</h3><p>A maior parte da água do planeta está nos oceanos e mares e contém sais dissolvidos.</p></div></div></div></section>
+
+<section id="cycle" class="screen inner"><div class="screenhead"><button class="backhome">← Explorar</button><small class="eyebrow">02 • CICLO DA ÁGUA</small><h2>A água está sempre <em>em movimento.</em></h2><p>Clique em cada etapa. A cena muda de verdade.</p></div>
+<div class="cyclebox"><div class="scene" id="waterScene"><span class="sun">☀️</span><span class="cloud cA">☁️</span><span class="cloud cB">☁️</span><span class="rain"></span><span class="mount">⛰️</span><span class="plant">🌳</span><span class="river"></span><span class="vapor"></span><strong id="sceneTitle">Evaporação</strong><small id="sceneText">O calor do Sol faz a água líquida virar vapor.</small></div>
+<div class="cyclesteps"><button class="cstep active" data-stage="0">01 <b>☀️ Evaporação</b></button><button class="cstep" data-stage="1">02 <b>☁️ Condensação</b></button><button class="cstep" data-stage="2">03 <b>🌧️ Precipitação</b></button><button class="cstep" data-stage="3">04 <b>🌱 Infiltração</b></button><button class="cstep" data-stage="4">05 <b>🌿 Transpiração</b></button></div></div></section>
+
+<section id="consume" class="screen inner"><div class="screenhead"><button class="backhome">← Explorar</button><small class="eyebrow">03 • PEGADA HÍDRICA</small><h2>A água que você <em>não vê.</em></h2><p>Arraste os controles e monte uma estimativa ilustrativa do seu consumo.</p></div>
+<div class="consumegrid"><div class="calc"><div class="total"><small>ESTIMATIVA</small><b id="total">246 L</b></div><label>🚿 Banho <output id="bo">90 L</output><input id="bath" type="range" min="0" max="180" value="90"></label><label>🦷 Dentes <output id="to">6 L</output><input id="teeth" type="range" min="0" max="20" value="6"></label><label>👕 Roupa <output id="co">120 L</output><input id="clothes" type="range" min="0" max="250" value="120"></label><label>🍽️ Louça <output id="do">30 L</output><input id="dishes" type="range" min="0" max="100" value="30"></label></div>
+<div class="hiddenfacts"><div>👕 <b>Camiseta</b><span>≈ 2.700 L*</span></div><div>☕ <b>Café</b><span>≈ 140 L*</span></div><div>🍫 <b>Chocolate</b><span>≈ 1.700 L*</span></div><small>*Valores aproximados para ilustrar a pegada hídrica.</small></div></div></section>
+
+<section id="lab" class="screen inner"><div class="screenhead"><button class="backhome">← Explorar</button><small class="eyebrow">04 • LABORATÓRIO H₂O</small><h2>Investigue a <em>molécula.</em></h2><p>Clique nos átomos para descobrir o papel de cada um.</p></div><div class="labbox"><div class="molecule"><div class="bond b1"></div><div class="bond b2"></div><button class="atom O" data-atom="O">O</button><button class="atom H h1" data-atom="H">H</button><button class="atom H h2" data-atom="H">H</button><span class="electron e1"></span><span class="electron e2"></span></div><div class="atomcard" id="atomcard"><small>ANÁLISE</small><h3>O — Oxigênio</h3><p>O átomo central da molécula de água.</p><div class="formula">H₂O = 2 H + 1 O</div></div></div></section>
+
+<section id="games" class="screen inner"><div class="screenhead"><button class="backhome">← Explorar</button><small class="eyebrow">05 • DESAFIOS</small><h2>Teste o que <em>aprendeu.</em></h2></div><div class="gamesgrid"><div class="game"><small>QUIZ</small><h3 id="q"></h3><div id="opts"></div><div class="gamefoot"><span id="prog"></span><b id="score">0 pontos</b></div><button id="again" class="bigbtn hidden">↻ Jogar de novo</button></div><div class="game"><small>DECISÕES</small><h3>Ajuda ou prejudica?</h3><div class="decision" id="decision"></div><div class="decisionbtn"><button data-answer="good">💚 Ajuda</button><button data-answer="bad">❌ Prejudica</button></div><p id="decisionresult"></p><small id="dprog"></small></div></div></section>
+
+<section id="facts" class="screen inner"><div class="screenhead"><button class="backhome">← Explorar</button><small class="eyebrow">06 • VOCÊ SABIA?</small><h2>Abra uma <em>gotinha.</em></h2><p>Cada uma guarda uma curiosidade.</p></div><div class="drops"><button class="drop" data-f="0">💧<span>01</span></button><button class="drop" data-f="1">💧<span>02</span></button><button class="drop" data-f="2">💧<span>03</span></button><button class="drop" data-f="3">💧<span>04</span></button><button class="drop" data-f="4">💧<span>05</span></button></div><div class="factcard" id="factcard"><b>💧</b><div><small>ESCOLHA UMA</small><h3>Que curiosidade será?</h3><p>Clique em uma gota acima.</p></div></div></section>
+
+<section id="mission" class="screen inner"><div class="screenhead"><button class="backhome">← Explorar</button><small class="eyebrow">07 • MISSÃO</small><h2>Você aceita o <em>desafio?</em></h2><p>Marque atitudes que você consegue praticar.</p></div><div class="missionbox"><div class="progress"><span id="bar"></span></div><b id="mcount">0/6</b><div class="checks"><label><input class="check" type="checkbox">🚿 Reduzir o tempo do banho</label><label><input class="check" type="checkbox">🦷 Fechar a torneira ao escovar</label><label><input class="check" type="checkbox">🔧 Avisar sobre vazamentos</label><label><input class="check" type="checkbox">🌧️ Aproveitar água da chuva para usos adequados</label><label><input class="check" type="checkbox">🧼 Usar a máquina com carga adequada</label><label><input class="check" type="checkbox">🗑️ Não jogar lixo em rios</label></div><div class="badge" id="badge">🌱 <b>Guardião em treinamento</b><small>Complete as 6 atitudes para desbloquear.</small></div></div></section>
+</div>
+<footer>ÁGUA. • Projeto escolar • <b>Gabriella Peres</b> • 2026</footer><button id="top">↑</button><div id="toast"></div><script src="script.js"></script></body></html>
